@@ -1,8 +1,11 @@
 body{
     background-image: url('./assets/poza\ site.jpg');
     background-repeat:no-repeat;
-    background-size:cover
+    background-size:cover;
+    
+    
 }
+
 
 .first_page_button{
     background-color:brown;
@@ -10,5 +13,9 @@ body{
     height:100px;
     width:100px;
     font-weight: bold;
-    font-family: 'Lucida sans';
+    font-family: 'Lucida sans';    
+}
+.header{
+    display: flex;
+    justify-content: center;
 }
