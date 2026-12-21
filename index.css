@@ -1,21 +1,40 @@
 body{
-    background-image: url('./assets/poza\ site.jpg');
+    background-image: url('./assets/poza-site.jpg');
     background-repeat:no-repeat;
     background-size:cover;
-    
-    
+    background-attachment: fixed;
+    font-family: serif;
+    display:flex;
+    flex-direction: column;
+    height:100vh;
+    margin: 0%;
 }
 
-
-.first_page_button{
-    background-color:brown;
-    color:antiquewhite;
-    height:100px;
-    width:100px;
-    font-weight: bold;
-    font-family: 'Lucida sans';    
+a.ref1:link, a.ref1:visited{
+    background-color: #5c00004c;
+    color: rgb(0, 0, 0);
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-align: center;
+    text-decoration: none;
+    display:inline-block;
+    font-family: 'Commissioner',sans-serif;
+    font-size: xx-large;
+    
 }
-.header{
+a:hover{
+    color:white;
+    background-color: rgba(56, 0, 0, 0.409);
+}
+p.lnk1{
+    margin-top: auto;
+    margin-bottom: 10%;
+    margin-left: 10%;
+}
+.hdr1{
     display: flex;
     justify-content: center;
+    font-family: "Chango",sans-serif;
+    font-size: 400%;
+    
 }
