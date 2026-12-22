@@ -1,5 +1,5 @@
 body{
-    background-image: url('./assets/poza-site.jpg');
+    background-image: url('./assets/poza-site-hd.jpg');
     background-repeat:no-repeat;
     background-size:cover;
     background-attachment: fixed;
@@ -11,18 +11,18 @@ body{
 }
 
 a.ref1:link, a.ref1:visited{
-    background-color: #5c00004c;
-    color: rgb(0, 0, 0);
+    background-color: #4A0E0E;
+    color: rgb(255, 255, 255);
     padding: 15px 25px;
     border-radius: 30px;
     text-align: center;
     text-decoration: none;
     display:inline-block;
-    font-family: 'Commissioner',sans-serif;
+    font-family: 'Inter',sans-serif;
     font-size: xx-large;
     
 }
-a:hover{
+a.ref1:hover{
     color:white;
     background-color: rgba(56, 0, 0, 0.409);
 }
@@ -36,5 +36,4 @@ p.lnk1{
     justify-content: center;
     font-family: "Chango",sans-serif;
     font-size: 400%;
-    
 }
