@@ -45,3 +45,19 @@ a.ref2:link, a.ref2:visited{
     min-height: 25vh;
     font-size: xx-large;
 }
+
+.ref{
+    color:#FAF7EF;
+    width: 140px;
+    height: 140px;
+    background-color:#4A0E0E;
+    border-radius: 50%;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+}
+.ref:visited{
+    color:#FAF7EF;
+}
