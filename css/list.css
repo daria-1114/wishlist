@@ -48,15 +48,28 @@ a.ref2:link, a.ref2:visited{
 
 .ref{
     color:#FAF7EF;
-    width: 140px;
-    height: 140px;
-    background-color:#4A0E0E;
-    border-radius: 50%;
+    width: 170px;
+    height: 160px;
+    background-image:url('../assets/blob.svg');
+    background-size:115%;
+    background-position: center;
     text-decoration: none;
     display: flex;
     justify-content: center;
     align-items: center;
     font-family: 'Inter', sans-serif;
+}
+.ref:nth-child(2){
+    background-image:url("../assets/blob_2.svg");
+}
+.ref:nth-child(3){
+    background-image:url("../assets/blob_3.svg");
+}
+.ref:nth-child(4){
+    background-image:url("../assets/blob_4.svg");
+}
+.ref:nth-child(5){
+    background-image: url("../assets/blob_5.svg");
 }
 .ref:visited{
     color:#FAF7EF;
