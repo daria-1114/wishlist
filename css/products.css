@@ -1,0 +1,33 @@
+body{
+    background-color:#FAF7EF;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 5rem;
+}
+
+.first{
+    display:flex;
+    flex-direction: row;
+    gap: 20rem;
+    justify-content: space-between;
+}
+.Ptitle{
+    font-family: 'Chango', sans-serif;
+    font-size: xx-large;
+
+}
+
+
+a.backR:link, a.backR:visited{
+    color: #4A0E0E;
+    display:inline-block;
+    font-family: 'Inter',sans-serif;
+    font-size: x-large;
+    text-decoration: underline;
+    
+}
+.products{
+    color:#4A0E0E
+}
